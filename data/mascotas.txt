@@ -1,0 +1,5 @@
+1|Luna|Perro|Labrador|4|Carlos Gomez|1145238890|1
+2|Michi|Gato|Siames|2|Laura Fernandez|1167891122|1
+3|Rocky|Perro|Bulldog Frances|5|Martin Perez|1133445566|1
+4|Kiwi|Ave|Canario|1|Sofia Morales|1155667788|1
+5|Toby|Perro|Mestizo|9|Diego Ruiz|1122334455|0

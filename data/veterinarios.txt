@@ -1,0 +1,4 @@
+1|MP-1024|Ana Martinez|Clinica General|1150012233|1
+2|MP-1089|Lucas Navarro|Cirugia|1150045566|1
+3|MP-1140|Valentina Diaz|Dermatologia|1150078899|1
+4|MP-0912|Roberto Silva|Traumatologia|1150091122|0

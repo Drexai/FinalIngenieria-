@@ -1,0 +1,6 @@
+# Archivos objeto y binarios compilados (se regeneran con build.bat)
+build/
+lib/
+*.o
+*.a
+*.exe

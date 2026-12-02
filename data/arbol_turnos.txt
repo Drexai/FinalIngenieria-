@@ -1,0 +1,5 @@
+1|1|1|2026-12-10|09:30|Control anual y vacunas|Programado
+2|2|3|2026-12-08|11:00|Consulta dermatologica|Atendido
+4|4|1|2026-12-09|10:15|Chequeo general|Cancelado
+3|3|2|2026-12-12|15:00|Evaluacion prequirurgica|Programado
+5|1|2|2026-12-15|16:30|Limpieza dental|Programado
