@@ -5,7 +5,7 @@
 #include <iostream>
 
 // ============================================================================
-// CLASE DE RELACIÓN: TURNO (compilada como librería libturno.a)
+// CLASE DE RELACIÓN: TURNO
 // Vincula una Mascota (idMascota) con un Veterinario (idVeterinario) en una
 // fecha (AAAA-MM-DD) y hora (HH:MM) determinadas.
 // Incluye:

@@ -5,7 +5,7 @@
 #include <iostream>
 
 // ============================================================================
-// ENTIDAD PRINCIPAL 1: MASCOTA (compilada como librería libmascota.a)
+// ENTIDAD PRINCIPAL 1: MASCOTA
 // Aplica encapsulamiento, constructores sobrecargados, constructor de copia,
 // destructor, miembro estático (instanciasActivas), sobrecarga de operadores
 // (==, <<) y función friend justificada.

@@ -6,10 +6,6 @@
 
 // ============================================================================
 // PROGRAMA PRINCIPAL - SISTEMA DE GESTIÓN DE TURNOS VETERINARIOS
-// Importa las entidades compiladas como librerías estáticas independientes:
-//   - libmascota.a (Mascota)
-//   - libveterinario.a (Veterinario)
-//   - libturno.a (Turno)
 // ============================================================================
 
 void menuMascotas(SistemaVeterinaria& sistema) {

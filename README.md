@@ -7,11 +7,12 @@ Aplicación de consola modular en C++ orientada a objetos para administrar **Mas
 ## Arquitectura y Estructura de Archivos
 
 ```text
-Final/
+FinalIngenieria-/
+├── VetTurnos.cbp          # Proyecto de Code::Blocks (abrir y compilar con F9)
 ├── include/               # Headers públicos (.h) y templates (.h)
-│   ├── Mascota.h          # Entidad 1 (compilada en libmascota.a)
-│   ├── Veterinario.h      # Entidad 2 (compilada en libveterinario.a)
-│   ├── Turno.h            # Clase relación (compilada en libturno.a)
+│   ├── Mascota.h          # Entidad 1 (módulo independiente)
+│   ├── Veterinario.h      # Entidad 2 (módulo independiente)
+│   ├── Turno.h            # Clase relación (módulo independiente)
 │   ├── Excepciones.h      # Jerarquía propia heredada de std::exception
 │   ├── ListaEnlazada.h    # Template de estructura Lista + funciones template
 │   ├── RepositorioArchivo.h # Template genérico de persistencia en archivos
@@ -20,9 +21,7 @@ Final/
 │   ├── ConsolaUI.h        # Colores ANSI, tablas alineadas y limpieza
 │   └── SistemaVeterinaria.h # Controlador de ABML, reglas de negocio y reportes
 ├── src/                   # Implementaciones (.cpp) y main.cpp
-├── lib/                   # Librerías estáticas (.a) importadas al ejecutable
 ├── data/                  # Archivos de ejemplo y persistencia (.txt)
-├── build.bat              # Script de compilación MinGW (genera .a y VetTurnos.exe)
 └── README.md              # Documentación de diseño y defensa
 ```
 
@@ -140,7 +139,7 @@ classDiagram
 
 ## Decisiones de Diseño (Guía para Defensa Oral)
 
-1. **Librerías independientes por entidad (`.a` + `.h`)**: `Mascota`, `Veterinario` y `Turno` se compilan por separado en `lib/libmascota.a`, `lib/libveterinario.a` y `lib/libturno.a`, y se enlazan en `main` mediante `-Llib -lturno -lveterinario -lmascota`.
+1. **Módulos independientes por entidad (`.h` + `.cpp`)**: `Mascota`, `Veterinario` y `Turno` están encapsuladas en sus propios archivos de interfaz (`include/`) e implementación (`src/`), compilados y enlazados por el proyecto de Code::Blocks (`VetTurnos.cbp`).
 2. **POO, `static`, operadores y `friend`**:
    - Cada entidad encapsula sus atributos privados, valida invariantes en los setters, define constructores sobrecargados, constructor de copia, operador `=`, destructor y un contador `static int instanciasEnMemoria`.
    - Sobrecarga de `==` (identidad por ID), `<` en `Turno` (orden cronológico `fecha -> hora -> id` para el ABB) y `<<` como `friend` para formateo directo.
@@ -152,11 +151,9 @@ classDiagram
 
 ---
 
-## Compilación y Ejecución
+## Compilación y Ejecución (Code::Blocks)
 
-```bat
-build.bat
-VetTurnos.exe
-```
+1. Abrir `VetTurnos.cbp` directamente en **Code::Blocks**.
+2. Compilar y ejecutar con **Build and run (`F9`)**.
 
-Al iniciar, el sistema carga automáticamente los datos de ejemplo desde `data/mascotas.txt`, `data/veterinarios.txt`, `data/turnos.txt` y `data/arbol_turnos.txt`.
+El proyecto ya viene configurado con `-std=c++17`, directorio de headers `include/` y directorio de trabajo en la raíz (`.`). Al iniciar, el sistema carga automáticamente los datos de ejemplo desde `data/mascotas.txt`, `data/veterinarios.txt`, `data/turnos.txt` y `data/arbol_turnos.txt`.

@@ -5,7 +5,7 @@
 #include <iostream>
 
 // ============================================================================
-// ENTIDAD PRINCIPAL 2: VETERINARIO (compilada como librería libveterinario.a)
+// ENTIDAD PRINCIPAL 2: VETERINARIO
 // Aplica encapsulamiento, constructores, destructor, miembro estático,
 // baja lógica (activo), sobrecarga de operadores (==, <<) y función friend.
 // ============================================================================

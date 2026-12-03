@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="VetTurnos" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/VetTurnos" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/VetTurnos" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="." />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-Wextra" />
+			<Add option="-std=c++17" />
+			<Add option="-fexceptions" />
+			<Add directory="include" />
+		</Compiler>
+		<Unit filename="include/ArbolTurnos.h" />
+		<Unit filename="include/ConsolaUI.h" />
+		<Unit filename="include/Excepciones.h" />
+		<Unit filename="include/ListaEnlazada.h" />
+		<Unit filename="include/Mascota.h" />
+		<Unit filename="include/RepositorioArchivo.h" />
+		<Unit filename="include/SistemaVeterinaria.h" />
+		<Unit filename="include/Turno.h" />
+		<Unit filename="include/Validador.h" />
+		<Unit filename="include/Veterinario.h" />
+		<Unit filename="src/ArbolTurnos.cpp" />
+		<Unit filename="src/ConsolaUI.cpp" />
+		<Unit filename="src/Mascota.cpp" />
+		<Unit filename="src/SistemaVeterinaria.cpp" />
+		<Unit filename="src/Turno.cpp" />
+		<Unit filename="src/Validador.cpp" />
+		<Unit filename="src/Veterinario.cpp" />
+		<Unit filename="src/main.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

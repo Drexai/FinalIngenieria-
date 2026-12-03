@@ -1,6 +1,7 @@
-# Archivos objeto y binarios compilados (se regeneran con build.bat)
-build/
-lib/
+# Archivos generados por Code::Blocks y compilación
+bin/
+obj/
 *.o
-*.a
 *.exe
+*.depend
+*.layout
